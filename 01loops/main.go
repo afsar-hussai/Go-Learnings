@@ -1,0 +1,15 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	// Practicing for
+
+	for i := 0; i < 10; i++ {
+		fmt.Printf("%d  ", i)
+
+	}
+	current_time()
+}
