@@ -6,7 +6,7 @@ import (
 	"net/http"
 )
 
-const url string = "https://lco.in"
+const url string = "http://localhost:3000"
 
 func main() {
 	fmt.Println("web starts here")
